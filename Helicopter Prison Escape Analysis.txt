@@ -1,0 +1,99 @@
+Helicopter Prison Escape Analysis
+
+This project analyzes a dataset of helicopter prison escapes to uncover patterns, trends, and insights about these daring events. The code performs web scraping, data cleaning, and exploratory data analysis (EDA) to generate actionable insights.
+
+1. Data Collection and Preparation
+
+Code Functionality:
+
+The code scrapes data from the Wikipedia page containing helicopter prison escapes using requests and BeautifulSoup.
+
+It identifies the correct table by looking for headers containing "Date" and "Prison name".
+
+All rows are parsed, and a Pandas DataFrame is created with relevant columns.
+
+The "Details" column is dropped to remove verbose unstructured text.
+
+Dates are converted to datetime objects, and additional columns such as Year, Month, and DayOfWeek are extracted for temporal analysis.
+
+Key Observations:
+
+The dataset is structured with columns: Date, Prison name, Country, Succeeded, Escapee(s), and more.
+
+Cleaning steps improve usability for further analysis.
+
+Conversion to datetime allows time-based grouping (year, month, day of the week).
+
+2. Exploratory Data Analysis (EDA)
+
+2.1 Temporal Trends
+
+Escapes per Year: The dataset is grouped by Year to count escapes each year.
+
+Visualization: Horizontal bar plots show trends over time.
+
+Observation: Some years show spikes in escapes, indicating periods of higher activity or reporting.
+
+2.2 Monthly and Weekly Patterns
+
+Month Analysis: The Month column is extracted from Date and grouped to count escapes per month.
+
+Day-of-Week Analysis: Similarly, the DayOfWeek column is used to identify which days of the week escapes occurred.
+
+Observation: Certain months or weekdays may show higher escape occurrences, hinting at seasonal or operational patterns.
+
+2.3 Geographical Distribution
+
+Country Analysis: The code counts escapes by Country and identifies the top 10 countries with the highest incidents.
+
+Visualization: Bar charts reveal which countries are hotspots for helicopter prison escapes.
+
+Observation: This helps highlight regions where prison security may require stronger measures.
+
+2.4 Success Rate of Escapes
+
+Filtering: The dataset is filtered for clear Succeeded values (Yes or No).
+
+Counting: Successes and failures are calculated and displayed as percentages.
+
+Visualization: A bar chart shows the proportion of successful vs failed attempts.
+
+Observation: This provides insight into how audacious but risky helicopter escapes are.
+
+2.5 Escapee Analysis
+
+Average Escapees: The code calculates the average number of individuals per incident using the Escapee(s) column.
+
+Persistent Escapees: By splitting escapee names, it identifies individuals who attempted multiple helicopter escapes.
+
+Duplicated Records: Recurrent escapees are displayed with their incidents, highlighting notorious figures.
+
+Observation: Certain individuals repeatedly attempt escapes, demonstrating exceptional determination and audacity.
+
+3. Findings
+
+Helicopter prison escapes are rare but high-profile events, often requiring careful planning.
+
+Temporal Patterns: Spikes in escapes during certain years or months may indicate opportunistic trends.
+
+Geography: Specific countries are disproportionately represented, highlighting potential vulnerabilities in prison security.
+
+Success Rates: Successful escapes are fewer than failures, showing the difficulty of executing such operations.
+
+Persistent Escapees: Some individuals repeatedly attempt helicopter escapes, revealing patterns of behavior and high-risk profiles.
+
+4. Conclusion
+
+The analysis demonstrates that helicopter prison escapes are complex, high-risk incidents with identifiable temporal, geographic, and individual patterns. By examining:
+
+When (year, month, day),
+
+Where (country), and
+
+Who (persistent escapees),
+
+we gain actionable insights to enhance prison security and understand criminal behavior.
+
+This project highlights the importance of continuous improvements in security measures, as well as the value of data analysis for understanding and mitigating rare but high-impact events like helicopter prison escapes.
+
+Note: The dataset may have limitations such as underreporting or incomplete records, so findings should be interpreted with caution.
