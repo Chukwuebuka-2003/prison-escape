@@ -2,7 +2,7 @@
 
 
 
-Here i'm trying to explain what i have understand about this topic.
+Here i'm trying to explain what i have understand about this project.
 
 
 
@@ -329,4 +329,5 @@ This project systematically explored helicopter prison escapes by scraping, clea
 
 
 Helicopter prison escapes, while rare, represent high-risk, high-ingenuity attempts that expose gaps in prison security. Over time, improved surveillance and restrictions on aerial access appear to have reduced their frequency. However, repeated offenders and occasional recent cases show that this phenomenon, though declining, has not disappeared entirely.
+
 
