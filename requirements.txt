@@ -1,0 +1,7 @@
+for this task mainly used librabies for analysis are
+pandas
+numpy
+matplotlib
+seaborn
+requests
+bs4 beautifulsoup
