@@ -1,0 +1,52 @@
+Date,Prison name,Country,Succeeded,Escapee(s),Year,Month,DayOfWeek,Escape_Number,Analysis_Timestamp,Prison name_Length,Country_Length,Succeeded_Length,Escapee(s)_Length,Has_Date,Has_Country
+1971-08-19,Santa Martha Acatitla,Mexico,Yes,"Joel David Kaplan
+Carlos Antonio Contreras Castro",1971.0,8.0,3.0,1,2025-09-15 16:39:45.801131,21,6,3,49,True,True
+1973-10-31,"Mountjoy Jail, Dublin",Ireland,Yes,JB O'HaganSeamus TwomeyKevin Mallon,1973.0,10.0,2.0,2,2025-09-15 16:39:45.801131,21,7,3,35,True,True
+1978-05-24,"United States Penitentiary, Marion, Illinois",United States,No,Garrett Brock TrapnellMartin Joseph McNallyJames Kenneth Johnson,1978.0,5.0,2.0,3,2025-09-15 16:39:45.801131,44,13,2,64,True,True
+1981-02-27,"Fleury-Mérogis, Essonne, Ile de France",France,Yes,Gérard DupréDaniel Beaumont,1981.0,2.0,4.0,4,2025-09-15 16:39:45.801131,38,6,3,27,True,True
+1981-05-07,"Orsainville Prison, Quebec City",Canada,No,Marina Paquet (hijacker)Giles Arseneault (prisoner),1981.0,5.0,3.0,5,2025-09-15 16:39:45.801131,31,6,2,51,True,True
+,Pentridge (HM Prison),Australia,No,David McMillan,,,,6,2025-09-15 16:39:45.801131,21,9,2,14,False,True
+1985-12-19,"Perry Correctional Institution, Pelzer, South Carolina",United States,Yes,James Rodney LeonardWilliam Douglas BallewJesse Glenn Smith,1985.0,12.0,3.0,7,2025-09-15 16:39:45.801131,54,13,3,59,True,True
+1985-12-31,"Cândido Mendes penitentiary, Ilha Grande, Rio de Janeiro",Brazil,Yes,"José Carlos dos Reis Encina, a.k.a. ""Escadinha""",1985.0,12.0,1.0,8,2025-09-15 16:39:45.801131,56,6,3,47,True,True
+1986-05-26,Prison de la Santé,France,Yes,Michel Vaujour,1986.0,5.0,0.0,9,2025-09-15 16:39:45.801131,18,6,3,14,True,True
+1986-11-05,"Federal Correctional Institution, Dublin, California",United States,Yes,Samantha Lopez,1986.0,11.0,2.0,10,2025-09-15 16:39:45.801131,52,13,3,14,True,True
+1986-11-23,"Prigione di Rebibbia, Rome",Italy,Yes,André BellaïcheGianluigi EspositoLuciano Cipollari,1986.0,11.0,6.0,11,2025-09-15 16:39:45.801131,26,5,3,50,True,True
+1987-12-10,Gartree (HM Prison),United Kingdom,Yes,Sydney DraperJohn Kendall,1987.0,12.0,3.0,12,2025-09-15 16:39:45.801131,19,14,3,25,True,True
+1988-07-11,Penitentiary of New Mexico,United States,Yes,Danny MahoneyFrancis MitchellRandy Lackey,1988.0,7.0,0.0,13,2025-09-15 16:39:45.801131,26,13,3,41,True,True
+1988-08-02,"Cárcel Bellavista, Bello, Colombia",Colombia,Yes,Dandeny MuñozBrances Muñoz,1988.0,8.0,1.0,14,2025-09-15 16:39:45.801131,34,8,3,26,True,True
+1988-12-23,"Cárcel Bellavista, Bello, Colombia",Colombia,Yes,—,1988.0,12.0,4.0,15,2025-09-15 16:39:45.801131,34,8,3,1,True,True
+1989-04-17,"Federal Holding Facility, Miami, Florida",United States,No,Ben Kramer,1989.0,4.0,0.0,16,2025-09-15 16:39:45.801131,40,13,2,10,True,True
+1989-08-19,"Arkansas Valley Correctional Facility, Colorado",United States,Yes,Ralph BrownFreddie Gonzales,1989.0,8.0,5.0,17,2025-09-15 16:39:45.801131,47,13,3,27,True,True
+1990-06-19,"Kent Penitentiary, British Columbia",Canada,Yes,Robert FordDavid Thomas,1990.0,6.0,1.0,18,2025-09-15 16:39:45.801131,35,6,3,23,True,True
+1991-04-07,"Rio Piedras State Penitentiary, Puerto Rico",Puerto Rico,Yes,William Lane,1991.0,4.0,6.0,19,2025-09-15 16:39:45.801131,43,11,3,12,True,True
+1992-02-24,Lyon Prison,France,Yes,—,1992.0,2.0,0.0,20,2025-09-15 16:39:45.801131,11,6,3,1,True,True
+,"Touraine Central Prison, Tours",France,No,—,,,,21,2025-09-15 16:39:45.801131,30,6,2,1,False,True
+1993-06-17,"Touraine Central Prison, Tours",France,No,Michel Vaujour,1993.0,6.0,3.0,22,2025-09-15 16:39:45.801131,30,6,2,14,True,True
+1996-12-30,"High Security Prison, Santiago",Chile,Yes,Four members of the Manuel Rodriguez Patriotic Front,1996.0,12.0,0.0,23,2025-09-15 16:39:45.801131,30,5,3,52,True,True
+1997-09-18,De Geerhorst prison,Netherlands,No,—,1997.0,9.0,3.0,24,2025-09-15 16:39:45.801131,19,11,2,1,True,True
+1999-03-25,Metropolitan Remand and Reception Centre,Australia,Yes,John Killick,1999.0,3.0,3.0,25,2025-09-15 16:39:45.801131,40,9,3,12,True,True
+2000-06-05,"Martin Treatment Center for Sexually Violent Predators, Martin County, Florida",United States,Yes,Steven Whitsett,2000.0,6.0,0.0,26,2025-09-15 16:39:45.801131,78,13,3,15,True,True
+2000-12-13,Lyon prison,France,Yes,—,2000.0,12.0,2.0,27,2025-09-15 16:39:45.801131,11,6,3,1,True,True
+2001-01-19,Luynes prison,France,Yes,Pascal Payet,2001.0,1.0,4.0,28,2025-09-15 16:39:45.801131,13,6,3,12,True,True
+2001-03-24,Draguignan prison,France,Yes,Abdelhamid CarnousEmile Forma-SariJean-Philippe Lecase,2001.0,3.0,5.0,29,2025-09-15 16:39:45.801131,17,6,3,54,True,True
+2001-05-28,Fresnes prison,France,No,—,2001.0,5.0,0.0,30,2025-09-15 16:39:45.801131,14,6,2,1,True,True
+2002-01-17,Parada Neto Penitentiary,Brazil,Yes,—,2002.0,1.0,3.0,31,2025-09-15 16:39:45.801131,24,6,3,1,True,True
+2002-12-30,"Las Cucharas prison, Ponce, Puerto Rico",United States,Yes,Orlando Cartagena Jose Rodriguez Victor Diaz Hector Diaz Jose Tapia,2002.0,12.0,0.0,32,2025-09-15 16:39:45.801131,39,13,3,67,True,True
+2003-04-04,Luynes prison,France,Yes,Eric AlboreoFranck PerlettoMichel Valero,2003.0,4.0,4.0,33,2025-09-15 16:39:45.801131,13,6,3,40,True,True
+,France,France,No,—,,,,34,2025-09-15 16:39:45.801131,6,6,2,1,False,True
+2005-12-10,Aiton Prison,France,Yes,Hubert SellesJean-Claude MorettiMohamed Bessame,2005.0,12.0,5.0,35,2025-09-15 16:39:45.801131,12,6,3,47,True,True
+2006-06-06,Korydallos Prison,Greece,Yes,Vassilis PaleokostasAlket Rizai,2006.0,6.0,1.0,36,2025-09-15 16:39:45.801131,17,6,3,31,True,True
+2007-04-15,"Lantin Prison, Liège",Belgium,Yes,Eric Ferdinand,2007.0,4.0,6.0,37,2025-09-15 16:39:45.801131,20,7,3,14,True,True
+2007-07-15,Grasse prison,France,Yes,Pascal Payet,2007.0,7.0,6.0,38,2025-09-15 16:39:45.801131,13,6,3,12,True,True
+2007-10-28,Ittre prison,Belgium,No,Nordin Benallal,2007.0,10.0,6.0,39,2025-09-15 16:39:45.801131,12,7,2,15,True,True
+2009-02-22,Korydallos Prison,Greece,Yes,Vasilis PaleokostasAlket Rizai,2009.0,2.0,6.0,40,2025-09-15 16:39:45.801131,17,6,3,30,True,True
+2009-04-27,"Domenjod Prison, Réunion",France,Yes,Juliano VerbardAlexin JismyFabrice Michel,2009.0,4.0,0.0,41,2025-09-15 16:39:45.801131,24,6,3,41,True,True
+2009-07-23,Bruges,Belgium,Yes,Ashraf Sekkaki plus three other criminals,2009.0,7.0,3.0,42,2025-09-15 16:39:45.801131,6,7,3,41,True,True
+2010-06-25,"HM Prison Isle of Wight, Isle of Wight",United Kingdom,No,Brian Lawrence,2010.0,6.0,4.0,43,2025-09-15 16:39:45.801131,38,14,2,14,True,True
+2012-03-22,"Sheksna, Penal colony N17",Russia,Yes,Alexey Shestakov,2012.0,3.0,3.0,44,2025-09-15 16:39:45.801131,25,6,3,16,True,True
+2013-02-24,"Trikala Prison, Trikala",Greece,No,Panagiotis Vlastos,2013.0,2.0,6.0,45,2025-09-15 16:39:45.801131,23,6,2,18,True,True
+2013-03-17,"Saint-Jérôme Detention Facility, Quebec",Canada,Yes,Benjamin Hudon-BarbeauDanny Provençal,2013.0,3.0,6.0,46,2025-09-15 16:39:45.801131,39,6,3,37,True,True
+2014-06-07,"Orsainville Detention Facility, Quebec",Canada,Yes,Yves DenisDenis LefebvreSerge Pomerleau,2014.0,6.0,5.0,47,2025-09-15 16:39:45.801131,38,6,3,39,True,True
+2016-02-22,Thiva,Greece,No,Pola RoupaNikos Maziotis,2016.0,2.0,0.0,48,2025-09-15 16:39:45.801131,5,6,2,24,True,True
+2018-07-01,"Réau, near Paris",France,Yes,Rédoine Faïd,2018.0,7.0,6.0,49,2025-09-15 16:39:45.801131,16,6,3,12,True,True
+2020-09-25,"Forest prison, Brussels",Belgium,No,Kristel A.,2020.0,9.0,4.0,50,2025-09-15 16:39:45.801131,23,7,2,10,True,True
